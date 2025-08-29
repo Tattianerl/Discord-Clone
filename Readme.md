@@ -5,6 +5,9 @@ O objetivo é aplicar conceitos de **responsividade, animações e menu mobile**
 
 ---
 
+## 🚀 Deploy
+🔗 [Clique aqui para acessar o projeto](https://tattianerl.github.io/Discord-Clone/)
+
 ## 📸 Demonstração
 
 ![Preview do projeto](./assets/image/preview.png)
